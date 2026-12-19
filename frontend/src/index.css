@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-agri-50: #f2fbf4;
+  --color-agri-100: #e0f5e5;
+  --color-agri-200: #c2eacc;
+  --color-agri-300: #91d8a3;
+  --color-agri-400: #59be73;
+  --color-agri-500: #33a351;
+  --color-agri-600: #24843e;
+  --color-agri-700: #1f6934;
+  --color-agri-800: #1d542d;
+  --color-agri-900: #194526;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f6faf7;
+  color: #14261a;
+}
+
+/* Subtle custom scrollbars for chat & tables */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7dbc9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9fc2a4;
+}

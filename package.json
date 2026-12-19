@@ -1,0 +1,42 @@
+{
+  "name": "smartkrishi_ai",
+  "version": "1.0.0",
+  "description": "SmartKrishi AI - Intelligent Multi-Agent Agriculture Assistant (MCP + OpenAI + PostgreSQL)",
+  "type": "module",
+  "main": "dist/src/backend/server.js",
+  "scripts": {
+    "dev": "tsx watch src/backend/server.ts",
+    "start": "node dist/src/backend/server.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "mcp:server": "tsx src/mcp/servers/agricultureServer.ts",
+    "mcp:test": "tsx src/scripts/testMcp.ts",
+    "db:migrate": "tsx database/migrate.ts",
+    "db:seed": "tsx database/seed.ts",
+    "db:setup": "npm run db:migrate && npm run db:seed",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^8.3.1",
+    "openai": "^7.79.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  }
+}
